@@ -1,0 +1,6 @@
+{
+  "name": "Hosorter",
+  "description": "Multi-tenant Hospital Management SaaS platform with strict hospital data isolation, Supabase Auth with Super Admin MFA, role-based dashboards, patient consent controls, private medical file storage, and immutable audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
